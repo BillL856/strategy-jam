@@ -67,7 +67,7 @@ Your bot should output exactly one JSON response per turn, followed by a newline
 
 ### Rules
 
-We will be holding it in a round-robin format, where everyone gets to go against everyone. If you make an invalid or illegal move, you will be disqualified. (it may be worth just checking if the move is in the provided legal move pool!)
+We will be holding it in a round-robin format, where everyone gets to go against everyone. If you make an invalid or illegal move, you will instantly lose the game. (it may be worth just checking if the move is in the provided legal move pool!)
 A win is worth 3 points, a draw 1 point, and a loss 0 points.
 
 
